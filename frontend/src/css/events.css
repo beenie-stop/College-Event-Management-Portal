@@ -1,0 +1,92 @@
+.events-container {
+  padding: 20px;
+  text-align: center;
+   display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.events-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+   background: linear-gradient(to right, #3949ab, #5c6bc0);
+  width:95vw;
+  padding: 5px;
+  color: #ffffff;
+}
+
+.message {
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.message.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+   gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+  margin-bottom: 40px;
+}
+
+.event-card {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.event-card:hover {
+  transform: scale(1.02);
+}
+
+.event-name {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.event-desc {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.event-date,
+.event-participants {
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.event-btn {
+  padding: 10px 15px;
+  background-color: #185a9d;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition:  0.3s;
+}
+
+.event-btn:hover {
+  background-color: #0056b3;
+}
+

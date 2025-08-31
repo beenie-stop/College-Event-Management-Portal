@@ -1,0 +1,131 @@
+/* Custom CSS for the DeleteEvent Component */
+.delete-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+.delete-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fdfefe;
+  margin-bottom: 2rem;
+  text-align: center;
+  background: linear-gradient(to right, #3949ab, #5c6bc0);
+  width:95vw;
+  padding: 5px;
+}
+.message {
+  margin-bottom: 1.5rem;
+  padding: 0.9rem 1.6rem;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+  width: 90%;
+  max-width: 500px;
+  backdrop-filter: blur(6px); /* glass effect */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2); /* strong shadow */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Success */
+.message.success {
+  background: rgba(162, 255, 183, 0.9);
+  color: #155724;
+  border-left: 6px solid #28a745; /* green highlight */
+}
+
+/* Error */
+.message.error {
+  background: rgba(248, 215, 218, 0.9);
+  color: #721c24;
+  border-left: 6px solid #dc3545; /* red highlight */
+}
+
+
+.event-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.event-card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.event-card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 0.5rem;
+}
+
+.event-card p {
+  color: #4b5563;
+  margin-bottom: 0.5rem;
+}
+
+.delete-btn {
+ margin-top: 10px;
+  background: #185a9d;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition:  0.3s, transform 0.2s;
+} 
+
+.delete-btn:hover {
+  background-color: #0f3e6b;
+  transform: translateY(-2px);
+}
+
+.delete-btn:active {
+  background-color: #0f3e6b;
+  transform: translateY(0);
+}
+
+/* Responsive adjustments */
+
+/* Adjusting the main container for smaller screens */
+@media (max-width: 768px) {
+  .delete-container {
+    padding: 1rem;
+  }
+  .delete-title {
+    font-size: 2rem;
+  }
+  .event-list {
+    grid-template-columns: 1fr; /* Stack cards on top of each other */
+    gap: 1rem;
+  }
+}
+
+/* Adding a breakpoint for tablets and larger screens */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .event-list {
+    grid-template-columns: repeat(2, 1fr); /* Two cards per row on tablets */
+  }
+}
+

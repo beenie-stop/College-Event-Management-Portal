@@ -1,0 +1,90 @@
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 ;
+  padding: 0 ;
+}
+
+/* Title / Navbar-like Banner */
+.title {
+  width: 100vw;
+  /* background: #3F5EFB;
+background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%); */
+  /* background: linear-gradient(to right, #000000, #1a1aff, #3a0ca3); */
+  background: linear-gradient(to right, #3949ab, #5c6bc0);
+  padding: 20px 0;
+  text-align: center;
+}
+
+.title p {
+  color: rgb(253, 252, 253);
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Cards Container */
+.card-container {
+  flex: 1; /* Fill rest of screen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 40px;
+
+}
+
+/* Cards */
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  padding: 25px;
+  width: 250px;
+  height: 150px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+ 
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Headings inside cards */
+.heading {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color:#3949ab;
+  margin-bottom: 1px;
+ margin-top: 1px;
+}
+
+/* Card description (optional text) */
+.description {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+.icon{
+  margin-bottom: 4px;
+}
+
+.Log {
+  position: absolute;      /* take it out of normal flow */
+  top: 20px;               /* distance from top */
+  right: 20px;             /* distance from right */
+}

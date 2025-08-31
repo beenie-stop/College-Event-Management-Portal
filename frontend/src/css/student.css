@@ -1,0 +1,74 @@
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 90px;
+  width: 100vw; 
+  padding: 20px 0;
+  text-align: center;
+ 
+}
+
+.title h1 {
+  color: rgb(255, 254, 255);
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 280px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.heading {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #007bff; /* Nice blue accent */
+}
+
+.description {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.5;
+}
+.Footer1{
+  margin-top: 200px;
+}
+.Log {
+  position: absolute;      /* take it out of normal flow */
+  top: 20px;               /* distance from top */
+  right: 20px;             /* distance from right */
+}
+
+
+

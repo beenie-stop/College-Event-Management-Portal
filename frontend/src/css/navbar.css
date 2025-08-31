@@ -1,0 +1,57 @@
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1a237e; /* Deep Blue */
+  padding: 20px 20px;
+ width: 96vw;
+ border-radius: 5px;
+  
+ 
+}
+ 
+
+/* Left & Right Links Container */
+.navbar .left, 
+.navbar .right {
+  display: flex;
+  gap: 20px;
+}
+
+/* Navbar Links */
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+  font-weight:bold;
+  transition: color 0.3s, transform 0.2s;
+}
+
+/* Hover Effect */
+.navbar a:hover {
+  color: #ffeb3b; /* Yellow hover */
+  transform: translateY(-2px);
+  
+}
+
+/* Active Link Style */
+.navbar a.active {
+  border-bottom: 2px solid #ffeb3b;
+  padding-bottom: 3px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar .left, 
+  .navbar .right {
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px 0;
+  }
+}
